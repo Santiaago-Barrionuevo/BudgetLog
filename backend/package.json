@@ -2,10 +2,15 @@
   "name": "budgetlog",
   "version": "1.0.0",
   "type": "module",
-  "description": "",
-  "main": "index.js",
+  "description": "Backend de BudgetLog 2.0 - Aplicación de gestión de finanzas personales",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:db": "jest --runInBand tests/database"
   },
   "keywords": [],
   "author": "",
@@ -15,5 +20,8 @@
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "jest": "30.4.2"
   }
 }
